@@ -27,7 +27,7 @@ Výsledný report `report_milan_angelis.pbix` se skládá z
 
 * srovnání procentuálního růstu cen potravin, mezd a HDP pro ČR
 * vývoj mezd pro konkrétní pracovní odvětví
-* TOP 5 potravin, jejichž ceny v průběhu sledovaného období rostly v průměru nejrychleji a nejpomaleji
+* TOP 3 potraviny, jejichž ceny v průběhu sledovaného období rostly v průměru nejrychleji a nejpomaleji
 
 ### 2. dashboard: Vývoj cen konkrétních potravin v čase
 
