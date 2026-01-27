@@ -20,25 +20,26 @@ Tento projekt navazuje na projekt z SQL a je zaměřen na vizualizaci datasetu t
 
 ## Řešení projektu
 
-Výsledný report `report_milan_angelis.pbix` se skládá z
-úvodní stránky a čtyř dashboardů.
+Výsledný report `report_ma.pbix` se skládá z
+úvodní stránky a tří dashboardů.
 
-### 1. dashboard: Vývoj cen, mezd a HDP v ČR
+### 1. dashboard: Životní úroveň v ČR
 
-* srovnání procentuálního růstu cen potravin, mezd a HDP pro ČR
-* vývoj mezd pro konkrétní pracovní odvětví
-* TOP 3 potraviny, jejichž ceny v průběhu sledovaného období rostly v průměru nejrychleji a nejpomaleji
+Srovnání vybraných ekonomických ukazatelů v rámci sledovaného období (2007-2018).
 
-### 2. dashboard: Vývoj cen konkrétních potravin v čase
+* Ekonomické trendy: Srovnání vývoje HDP, průměrných mezd a cen potravin v čase.
+* Rozdílová analýza: Porovnání tempa růstu mezd vůči růstu cen.
 
-* detailní vývoj cen konkrétních kategorií potravin
-* informace, jaké množství dané potraviny si lze v daném roce zakoupit za průměrnou mzdu
-* srovnání cen konkrétní potraviny mezi jednotlivými kraji ČR v daném roce
+### 2. dashboard: Cena a dostupnost konkrétních potravin
 
-### 3. dashboard: Srovnání socioekonomických ukazatelů (ČR a ostatní evropské státy)
+Srovnání cen  a dostupnosti konkrétních potravin za sledované období (2007-2018).
 
-* srovnání vybraných socioekonomických ukazatelů (HDP, HDP per capita a GINI) mezi Českou republikou a ostatními evropskými zeměmi
+* Ceny: Vývoj cen konkrétních potravin v čase a jak se lišily napříč kraji ČR.
+* Dostupnost: Množství dané potraviny zakoupitelné za průměrnou mzdu v konkrétním odvětví a regionu.
 
-### 4. dashboard: Vývoj socioekonomických ukazatelů (státy střední Evropy)
+### 3. dashboard: Evropský kontext
 
-* vývoj vybraných socioekonomických ukazatelů (HDP, HDP per capita, GINI a populace) v čase pro ČR a ostatní státy střední Evropy
+Socioekonomické srovnání  České republiky v rámci Evropy na základě srovnání bohatství vs. nerovnost.
+
+* Bohatství reprezentováno ukazatelem HDP per capita (HDP / populace)
+* Nerovnost vyjádřena GINI koeficientem (čím vyšší GINI, tím vyšší nerovnost).
